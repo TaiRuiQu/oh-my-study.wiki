@@ -1,16 +1,16 @@
 **Oh My Study**
 
-- [Home](Home)
-- [Quick Start](Quick-Start)
-- [Feature Guide](Feature-Guide)
-- [Tech for nerds](Tech-for-nerds)
+- [Home](https://github.com/TaiRuiQu/oh-my-study/wiki/Home)
+- [Quick Start](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start)
+- [Feature Guide](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide)
+- [Tech for nerds](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds)
 
 **简体中文**
 
-- [首页](Home-zh-CN)
-- [快速开始](Quick-Start-zh-CN)
-- [功能详解](Feature-Guide-zh-CN)
-- [技术内幕](Tech-for-nerds-zh-CN)
+- [首页](https://github.com/TaiRuiQu/oh-my-study/wiki/Home-zh-CN)
+- [快速开始](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-zh-CN)
+- [功能详解](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN)
+- [技术内幕](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds-zh-CN)
 
 **Project / 项目**
 

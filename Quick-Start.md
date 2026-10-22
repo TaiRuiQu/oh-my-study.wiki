@@ -1,6 +1,6 @@
 # Quick Start
 
-[Home](Home) · **Quick Start** · [Feature Guide](Feature-Guide) · [Tech for nerds](Tech-for-nerds) · [简体中文](Quick-Start-zh-CN)
+[Home](https://github.com/TaiRuiQu/oh-my-study/wiki/Home) · **Quick Start** · [Feature Guide](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide) · [Tech for nerds](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds) · [简体中文](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-zh-CN)
 
 ## Your first exam
 
@@ -47,4 +47,4 @@ AI processing sends page images and task context, including relevant saved quest
 
 Open **Recognition results** and review unreadable pages and unmatched references. Check uncertain grades separately: they do not automatically enter Wrong questions. Save corrections before exporting or switching libraries. Inspect the exported PDF before printing, especially formulas, cropped figures, and pagination.
 
-Continue with the [Feature Guide](Feature-Guide) for exact steps, limits, and recovery advice.
+Continue with the [Feature Guide](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide) for exact steps, limits, and recovery advice.

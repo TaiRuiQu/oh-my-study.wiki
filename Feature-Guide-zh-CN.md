@@ -1,6 +1,6 @@
 # 功能详解
 
-[首页](Home-zh-CN) · [快速开始](Quick-Start-zh-CN) · **功能详解** · [技术内幕](Tech-for-nerds-zh-CN) · [English](Feature-Guide)
+[首页](https://github.com/TaiRuiQu/oh-my-study/wiki/Home-zh-CN) · [快速开始](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-zh-CN) · **功能详解** · [技术内幕](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds-zh-CN) · [English](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide)
 
 ## 目录
 

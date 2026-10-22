@@ -1,6 +1,6 @@
 # Tech for nerds
 
-[Home](Home) · [Quick Start](Quick-Start) · [Feature Guide](Feature-Guide) · **Tech for nerds** · [简体中文](Tech-for-nerds-zh-CN)
+[Home](https://github.com/TaiRuiQu/oh-my-study/wiki/Home) · [Quick Start](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start) · [Feature Guide](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide) · **Tech for nerds** · [简体中文](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds-zh-CN)
 
 This page explains the current implementation, including the boundaries behind its user-visible behavior. Source links target `main`; installed releases and future commits may differ.
 

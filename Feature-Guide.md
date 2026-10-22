@@ -1,6 +1,6 @@
 # Feature Guide
 
-[Home](Home) · [Quick Start](Quick-Start) · **Feature Guide** · [Tech for nerds](Tech-for-nerds) · [简体中文](Feature-Guide-zh-CN)
+[Home](https://github.com/TaiRuiQu/oh-my-study/wiki/Home) · [Quick Start](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start) · **Feature Guide** · [Tech for nerds](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds) · [简体中文](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN)
 
 ## Contents
 

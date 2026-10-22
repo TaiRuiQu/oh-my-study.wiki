@@ -1,6 +1,6 @@
 # Tech for nerds：技术内幕
 
-[首页](Home-zh-CN) · [快速开始](Quick-Start-zh-CN) · [功能详解](Feature-Guide-zh-CN) · **技术内幕** · [English](Tech-for-nerds)
+[首页](https://github.com/TaiRuiQu/oh-my-study/wiki/Home-zh-CN) · [快速开始](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-zh-CN) · [功能详解](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN) · **技术内幕** · [English](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds)
 
 本页介绍当前实现及用户行为背后的边界。源码链接指向 `main`，已安装版本和后续提交可能不同。
 

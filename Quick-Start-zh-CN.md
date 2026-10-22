@@ -1,6 +1,6 @@
 # 快速开始
 
-[首页](Home-zh-CN) · **快速开始** · [功能详解](Feature-Guide-zh-CN) · [技术内幕](Tech-for-nerds-zh-CN) · [English](Quick-Start)
+[首页](https://github.com/TaiRuiQu/oh-my-study/wiki/Home-zh-CN) · **快速开始** · [功能详解](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN) · [技术内幕](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds-zh-CN) · [English](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start)
 
 ## 处理第一份试卷
 
@@ -47,4 +47,4 @@ AI 处理会将页面图片和任务上下文（包括相关已保存题目与�
 
 打开 **整理结果**，核查无法识别的页面和未匹配答案。另行检查待确认判定，它们不会自动进入错题集。导出或切换资料库前保存修改。打印前检查 PDF，尤其是公式、配图裁片和分页。
 
-具体步骤、限制与恢复方法见[功能详解](Feature-Guide-zh-CN)。
+具体步骤、限制与恢复方法见[功能详解](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN)。
