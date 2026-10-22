@@ -2,6 +2,21 @@
 
 [首页](https://github.com/TaiRuiQu/oh-my-study/wiki/Home-zh-CN) · **快速开始** · [功能详解](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN) · [技术内幕](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds-zh-CN) · [English](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start)
 
+## 分页阅读路线
+
+按顺序完成四篇教程，每一步都有可以检查的具体成果，再进入下一步。
+
+![学习流程：模型设置、本地导入、识别、对照原件、题目集合和 PDF 导出。](https://raw.githubusercontent.com/wiki/TaiRuiQu/oh-my-study/images/study-workflow.png)
+
+| 章节 | 阅读内容 |
+| --- | --- |
+| [1. 安装并准备首个模型](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-Setup-zh-CN) | 完整安装、连接保存、能力与执行策略。 |
+| [2. 导入并识别第一份试卷](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-First-Exam-zh-CN) | 材料准备、模式选择、首次任务与失败处理。 |
+| [3. 核对证据并完成首次修正](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-Verify-zh-CN) | 对照证据、修正公式与评分、理解保护。 |
+| [4. 制作复习资料并保护资料库](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-Review-Export-zh-CN) | 复习集合、分别导出、打印检查和备份。 |
+
+下方为本节总览，详细说明请进入相应章节。
+
 ## 处理第一份试卷
 
 1. **安装。** 从[发布版本](https://github.com/TaiRuiQu/oh-my-study/releases)下载 Windows 10/11 x64 包。不确定时选名称含 `aot`、不含 `avx512` 的版本。运行 MSI，或完整解压便携 ZIP 后打开 `OhMyStudy.App.exe`。其他版本与依赖说明见[安装指南](https://github.com/TaiRuiQu/oh-my-study/blob/main/docs/installation.zh-CN.md)。

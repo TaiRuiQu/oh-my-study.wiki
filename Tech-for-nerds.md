@@ -4,6 +4,24 @@
 
 This page explains the current implementation, including the boundaries behind its user-visible behavior. Source links target `main`; installed releases and future commits may differ.
 
+## Chapter reading path
+
+Follow the seven implementation chapters from architecture to printed output. Each explains the boundary, the design tradeoff, failure handling, and relevant source files.
+
+![Data boundaries: the local library retains originals and records; selected providers receive images and context; optional code follows a separate execution policy.](https://raw.githubusercontent.com/wiki/TaiRuiQu/oh-my-study/images/data-boundaries.png)
+
+| Chapter | What you will learn |
+| --- | --- |
+| [Architecture, build constraints, and verification](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Architecture) | Layers, action tracing, AOT constraints and verification by risk. |
+| [Document preparation, page identity, and coordinate transforms](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Document-Pipeline) | Asset/page identity, roles, coordinate calculations and caching. |
+| [Provider adapters, tool-loop protocol, streaming, and usage](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Model-Loop) | Native continuation, streaming, tools, loop limits and usage. |
+| [Question schema, grading invariants, and preservation rules](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Validation-Grading) | Shape/semantic examples, scores, preservation and finish checks. |
+| [Job lifecycle, cancellation barriers, and code isolation](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Jobs-Execution) | Durable state, cancellation barriers, digest-bound approval and isolation. |
+| [SQLite schema, asset ownership, backups, and migrations](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Storage-Recovery) | Table relationships, serialized repository, coherent snapshots and migration. |
+| [Native reading, formula assets, and controlled PDF compilation](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Rendering-Export) | Native display, formula SVG, fixed templates and diagnostics. |
+
+The overview below is a reference; open a chapter for the detailed walkthrough.
+
 ## Contents
 
 - [Architecture](#architecture)

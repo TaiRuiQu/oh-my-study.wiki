@@ -2,6 +2,21 @@
 
 [Home](https://github.com/TaiRuiQu/oh-my-study/wiki/Home) · **Quick Start** · [Feature Guide](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide) · [Tech for nerds](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds) · [简体中文](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-zh-CN)
 
+## Chapter reading path
+
+Follow these four short tutorials in order. Each ends with a concrete result you can inspect before moving on.
+
+![Study workflow: model setup, local import, recognition, source review, question collections, and PDF export.](https://raw.githubusercontent.com/wiki/TaiRuiQu/oh-my-study/images/study-workflow.png)
+
+| Chapter | What you will learn |
+| --- | --- |
+| [1. Install and prepare your first model](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-Setup) | Install, save a connection, confirm capabilities and execution policy. |
+| [2. Import and recognize your first exam](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-First-Exam) | Prepare files, choose a mode, follow the first task, recover from failure. |
+| [3. Verify evidence and make your first correction](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-Verify) | Compare evidence, correct formulas/grades, understand preservation. |
+| [4. Build a review pack and protect your library](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-Review-Export) | Choose collections, export two editions, inspect and back up. |
+
+The overview below is a reference; open a chapter for the detailed walkthrough.
+
 ## Your first exam
 
 1. **Install.** Get a Windows 10/11 x64 build from [Releases](https://github.com/TaiRuiQu/oh-my-study/releases). If unsure, choose a filename containing `aot` without `avx512`. Run the MSI installer, or fully extract the portable ZIP and open `OhMyStudy.App.exe`. See [installation](https://github.com/TaiRuiQu/oh-my-study/blob/main/docs/installation.md) for other variants and prerequisites.

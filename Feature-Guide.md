@@ -2,6 +2,25 @@
 
 [Home](https://github.com/TaiRuiQu/oh-my-study/wiki/Home) · [Quick Start](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start) · **Feature Guide** · [Tech for nerds](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds) · [简体中文](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide-zh-CN)
 
+## Chapter reading path
+
+Choose a workflow below for prerequisites, exact behavior, worked examples, limits, and recovery steps. The quick reference remains farther down this page.
+
+![Evidence model: a normalized region on the unrotated source page links to structured question blocks, answers, grades, and nested parts.](https://raw.githubusercontent.com/wiki/TaiRuiQu/oh-my-study/images/question-evidence.png)
+
+| Chapter | What you will learn |
+| --- | --- |
+| [Providers, models, thinking, and cost configuration](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Models) | Configuration fields, catalog drafts, thinking, and a cost example. |
+| [Import modes, limits, and original-page management](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Import) | Format/size limits, three mode contracts, page order and evidence. |
+| [Reading, navigation, and structured question editing](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Workspace-Editing) | Search/sort, original viewer, shortcuts, blocks and nested parts. |
+| [Reference answers, grading evidence, and re-recognition](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-References) | Matching evidence, grading priority, coverage, safe reruns. |
+| [Task progress, cancellation, and execution requests](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Tasks) | Activity logs, permissions, sandboxing, cancellation and interruption. |
+| [PDF editions, page layouts, figures, and formula checks](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Export) | Scope, editions, layouts, figures and formula diagnostics. |
+| [Library location, backups, recovery, and deletion](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Library) | Copy/switch, independent backups, recovery and deletion scope. |
+| [Troubleshooting, appearance, language, and practical limits](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Troubleshooting) | Stage-based diagnosis, language/font limits, useful issue reports. |
+
+The overview below is a reference; open a chapter for the detailed walkthrough.
+
 ## Contents
 
 - [Providers, models, and pricing](#providers-models-and-pricing)

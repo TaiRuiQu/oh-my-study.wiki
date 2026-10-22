@@ -2,6 +2,25 @@
 
 [首页](https://github.com/TaiRuiQu/oh-my-study/wiki/Home-zh-CN) · [快速开始](https://github.com/TaiRuiQu/oh-my-study/wiki/Quick-Start-zh-CN) · **功能详解** · [技术内幕](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-for-nerds-zh-CN) · [English](https://github.com/TaiRuiQu/oh-my-study/wiki/Feature-Guide)
 
+## 分页阅读路线
+
+选择下列工作流，查看准备条件、实际行为、示例、限制与恢复步骤。本页下方保留速查。
+
+![证据模型：未旋转原页上的归一化区域关联结构化题干、答案、评分和小问。](https://raw.githubusercontent.com/wiki/TaiRuiQu/oh-my-study/images/question-evidence.png)
+
+| 章节 | 阅读内容 |
+| --- | --- |
+| [供应商、模型、思考与费用配置](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Models-zh-CN) | 配置字段、目录草稿、思考、费用计算例子。 |
+| [导入模式、限制与原件页面管理](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Import-zh-CN) | 格式限制、三种契约、页序与引用保护。 |
+| [阅读、导航与结构化题目编辑](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Workspace-Editing-zh-CN) | 搜索排序、原件、快捷键、块/小问编辑。 |
+| [参考答案、评分证据与重新识别](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-References-zh-CN) | 匹配依据、评分优先级、覆盖和安全重跑。 |
+| [任务进度、取消与执行请求](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Tasks-zh-CN) | 活动日志、许可、沙箱、取消与中断。 |
+| [PDF 版本、版式、配图与公式检查](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Export-zh-CN) | 范围、版本、纸型、配图和公式诊断。 |
+| [资料库位置、备份、恢复与删除](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Library-zh-CN) | 复制切换、独立备份、恢复和删除范围。 |
+| [故障处理、外观、语言与实际边界](https://github.com/TaiRuiQu/oh-my-study/wiki/Features-Troubleshooting-zh-CN) | 按阶段排查、语言/字体边界、问题报告。 |
+
+下方为本节总览，详细说明请进入相应章节。
+
 ## 目录
 
 - [供应商、模型与价格](#供应商模型与价格)

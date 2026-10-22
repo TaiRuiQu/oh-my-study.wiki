@@ -4,6 +4,24 @@
 
 本页介绍当前实现及用户行为背后的边界。源码链接指向 `main`，已安装版本和后续提交可能不同。
 
+## 分页阅读路线
+
+从架构到打印输出，七篇章节解释各边界、设计取舍、失败处理与相关源码。
+
+![数据边界：资料库保留原件与记录，供应商接收图片与上下文，可选代码遵循独立执行策略。](https://raw.githubusercontent.com/wiki/TaiRuiQu/oh-my-study/images/data-boundaries.png)
+
+| 章节 | 阅读内容 |
+| --- | --- |
+| [架构、构建约束与验证](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Architecture-zh-CN) | 职责分层、操作链、AOT、风险与验证。 |
+| [文档准备、页面身份与坐标变换](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Document-Pipeline-zh-CN) | 资源/页身份、角色、坐标计算和缓存。 |
+| [供应商适配、工具循环、流式与用量](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Model-Loop-zh-CN) | 协议续接、流式、工具、循环边界和用量。 |
+| [题目结构、评分不变量与保留规则](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Validation-Grading-zh-CN) | 结构/语义校验例子、分数、保护和完成检查。 |
+| [任务生命周期、取消屏障与代码隔离](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Jobs-Execution-zh-CN) | 持久状态、取消屏障、摘要许可与隔离。 |
+| [SQLite 结构、资源归属、备份与迁移](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Storage-Recovery-zh-CN) | 表关系、串行仓储、一致快照和迁移。 |
+| [原生阅读、公式资源与受控 PDF 编译](https://github.com/TaiRuiQu/oh-my-study/wiki/Tech-Rendering-Export-zh-CN) | 原生显示、SVG 公式、固定模板与诊断。 |
+
+下方为本节总览，详细说明请进入相应章节。
+
 ## 目录
 
 - [架构](#架构)
